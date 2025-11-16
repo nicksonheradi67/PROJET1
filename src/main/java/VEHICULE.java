@@ -1,16 +1,16 @@
 public class VEHICULE {
     private String marque;
-    private String num_plaque;
+    private int annee_fabrication;
     private String modele;
     private String id;
-    private String moteur;
+    private int vitesse;
 
-    public VEHICULE(String marque,String num_plaque,String modele,String id,String moteur){
+    public VEHICULE(String marque,int annee_fabrication,String modele,String id,int vitesse){
         this.marque= marque;
-        this.num_plaque= num_plaque;
+        this.annee_fabrication = annee_fabrication;
         this.modele= modele;
         this.id= id;
-        this.moteur= moteur;
+        this.vitesse = vitesse;
 
     }
 
@@ -19,21 +19,25 @@ public class VEHICULE {
     public void setMarque(String marque){
         this.marque=marque;
     }
-    public void setNum_plaque(String num_plaque){
-        this.num_plaque=num_plaque;
+    public void setAnnee_fabrication(int annee_fabrication){
+        this.annee_fabrication = annee_fabrication;
     }
     public void setModele(String modele){
         this.modele=modele;
     }
     public void setId(String id){
-        this.id=id;
+        this.id= id;
     }
-    public void setMoteur(String moteur){
-        this.moteur=moteur;
+    public void setVitesse(int vitesse){
+        this.vitesse = vitesse;
     }
 
     public String getMarque() {
         return this.marque;
+    }
+
+    public int getAnnee_fabrication() {
+        return this.annee_fabrication;
     }
 
     public String getId() {
@@ -44,22 +48,20 @@ public class VEHICULE {
         return this.modele;
     }
 
-    public String getNum_plaque() {
-        return this.num_plaque;
+    public int getVitesse() {
+        return this.vitesse;
     }
 
-    public String getMoteur() {
-        return this.moteur;
-    }
 
     public void description(){
-        System.out.println("Id: "+this.id);
-        System.out.println("Marque: "+this.marque);
-        System.out.println("Modele: "+this.modele);
-        System.out.println("Numero de plaque: "+this.num_plaque);
-        System.out.println("Moteur: "+this.moteur);
+        System.out.println("Id du vehicule: "+this.id);
+        System.out.println("Marque du vehicule: "+this.marque);
+        System.out.println("Modele du vehicule: "+this.modele);
+        System.out.println("Numero de plaque: "+this.annee_fabrication);
+        System.out.println("Vitesse maximale: "+this.vitesse);
 
 
     }
 
-}
+
+    }

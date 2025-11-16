@@ -1,14 +1,14 @@
-public class Voiture {
+public class Voiture extends VEHICULE{
     private int nombre_porte;
     private String type_carburant;
-    private int puisance_moteur;
+    private String num_plaque;
     private String couleur;
     private String marque;
 
-    public Voiture(int nombre_porte,String type_carburant,int puisance_moteur,String couleur,String marque){
+    public Voiture(int nombre_porte, String type_carburant, String num_plaque, String couleur, String marque){
         this.nombre_porte=nombre_porte;
         this.type_carburant=type_carburant;
-        this.puisance_moteur=puisance_moteur;
+        this.num_plaque = num_plaque;
         this.couleur=couleur;
         this.marque=marque;
     }
@@ -21,8 +21,8 @@ public class Voiture {
         this.type_carburant = type_carburant;
     }
 
-    public void setPuisance_moteur(int puisance_moteur) {
-        this.puisance_moteur = puisance_moteur;
+    public void setNum_plaque(String num_plaque) {
+        this.num_plaque = num_plaque;
     }
 
     public void setCouleur(String couleur) {
@@ -41,8 +41,8 @@ public class Voiture {
         return this.type_carburant;
     }
 
-    public int getPuisance_moteur() {
-        return this.puisance_moteur;
+    public String getNum_plaque() {
+        return this.num_plaque;
     }
 
     public String getCouleur() {
@@ -51,5 +51,14 @@ public class Voiture {
 
     public String getMarque() {
         return this.marque;
+    }
+
+    @Override
+    public void description() {
+        System.out.println("Nombre des portes: "+this.nombre_porte);
+        System.out.println("Type de carburant: "+this.type_carburant);
+        System.out.println("Numéro de plaque: "+this.num_plaque);
+        System.out.println("Couleur de la voiture: "+this.couleur);
+        System.out.println("Marque de la voiture: "+this.marque);
     }
 }

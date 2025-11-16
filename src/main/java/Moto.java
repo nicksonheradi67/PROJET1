@@ -1,15 +1,15 @@
-public class Moto {
+public class Moto extends VEHICULE{
     private int cylindre;
-    private String type_de_moto;
+    private String modele;
     private String couleur;
-    private String id;
+    private int puissance_moteur;
     private String marque;
 
-    public Moto(int cylindre,String couleur,String id,String marque,String type_de_moto){
+    public Moto(int cylindre, String couleur, int puissance_moteur, String marque, String modele){
         this.cylindre=cylindre;
         this.couleur=couleur;
-        this.type_de_moto=type_de_moto;
-        this.id=id;
+        this.modele = modele;
+        this.puissance_moteur = puissance_moteur;
         this.marque=marque;
     }
 
@@ -17,16 +17,16 @@ public class Moto {
         this.cylindre = cylindre;
     }
 
-    public void setType_de_moto(String type_de_moto) {
-        this.type_de_moto = type_de_moto;
+    public void setModele(String modele) {
+        this.modele = modele;
     }
 
     public void setCouleur(String couleur) {
         this.couleur = couleur;
     }
 
-    public void setId(String id) {
-        this.id = id;
+    public void setPuissance_moteur(int puissance_moteur) {
+        this.puissance_moteur = puissance_moteur;
     }
 
     public void setMarque(String marque) {
@@ -37,19 +37,28 @@ public class Moto {
         return this.cylindre;
     }
 
-    public String getType_de_moto() {
-        return this.type_de_moto;
+    public String getModele() {
+        return this.modele;
     }
 
     public String getCouleur() {
         return this.couleur;
     }
 
-    public String getId() {
-        return this.id;
+    public int getPuissance_moteur() {
+        return this.puissance_moteur;
     }
 
     public String getMarque() {
         return this.marque;
+    }
+
+    @Override
+    public void description() {
+        System.out.println("Nombre de cylindres: "+this.cylindre);
+        System.out.println("Modele de la moto: "+this.modele);
+        System.out.println("Couleur de la moto: "+this.couleur);
+        System.out.println("Marque de la moto: "+this.marque);
+        System.out.println("Puissance du moteur: "+this.puissance_moteur);
     }
 }
