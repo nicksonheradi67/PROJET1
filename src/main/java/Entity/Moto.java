@@ -1,4 +1,6 @@
-public class Moto extends VEHICULE{
+package Entity;
+
+public class Moto extends VEHICULE implements Moteur{
     private int cylindre;
     private String modele;
     private String couleur;
@@ -51,6 +53,13 @@ public class Moto extends VEHICULE{
 
     public String getMarque() {
         return this.marque;
+    }
+    public void demarrerMoteur(){
+        System.out.println(" la moto"+modele+" demarre son moteur");
+
+    }
+    public void arrerMoteur(){
+        System.out.println(" la moto"+modele+" coupe son moteur");
     }
 
     @Override

@@ -1,4 +1,6 @@
-public class Camion extends VEHICULE{
+package Entity;
+
+public class Camion extends VEHICULE implements Moteur{
     private String modele;
     private String type_carburant;
     private String num_plaque;
@@ -51,6 +53,13 @@ public class Camion extends VEHICULE{
 
     public String getMarque() {
         return this.marque;
+    }
+    public void demarrerMoteur(){
+        System.out.println(" le camion"+modele+" demarre son moteur");
+
+    }
+    public void arrerMoteur(){
+        System.out.println(" le camion"+modele+" coupe son moteur");
     }
 
     public void description(){

@@ -1,4 +1,6 @@
-public class Voiture extends VEHICULE{
+package Entity;
+
+public class Voiture extends VEHICULE implements Moteur{
     private int nombre_porte;
     private String type_carburant;
     private String num_plaque;
@@ -51,6 +53,13 @@ public class Voiture extends VEHICULE{
 
     public String getMarque() {
         return this.marque;
+    }
+    public void demarrerMoteur(){
+        System.out.println(" le vehicule"+marque+" demarre son moteur");
+
+    }
+    public void arrerMoteur(){
+        System.out.println(" le vehicule"+marque+" coupe son moteur");
     }
 
     @Override

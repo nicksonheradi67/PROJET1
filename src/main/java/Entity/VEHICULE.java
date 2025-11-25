@@ -1,4 +1,6 @@
-public class VEHICULE {
+package Entity;
+
+public class VEHICULE implements Roulant, Transport{
     private String marque;
     private int annee_fabrication;
     private String modele;
@@ -50,6 +52,19 @@ public class VEHICULE {
 
     public int getVitesse() {
         return this.vitesse;
+    }
+
+    public void rouler(){
+        System.out.println(" le vehicule"+modele+" demarre son moteur");
+
+    }
+    public void freiner(){
+        System.out.println(" le vehicule"+modele+" coupe son moteur");
+    }
+
+    public int nombre_passager() {
+        System.out.println(" le vehicule transporte" + modele + " passagers");
+        return nombre_passager();
     }
 
 

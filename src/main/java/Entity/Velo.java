@@ -1,3 +1,5 @@
+package Entity;
+
 public class Velo extends VEHICULE {
     private String type_de_velo;
     private int vitesse_max;
