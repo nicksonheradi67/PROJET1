@@ -1,6 +1,8 @@
 package Entity;
 
-public class Camion extends VEHICULE implements Moteur{
+import Interface.Moteur;
+
+public class Camion extends VEHICULE implements Moteur {
     private String modele;
     private String type_carburant;
     private String num_plaque;

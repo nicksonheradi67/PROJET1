@@ -1,4 +1,4 @@
-package Entity;
+package Interface;
 
 public interface Moteur {
     void demarrerMoteur();

@@ -1,6 +1,9 @@
 package Entity;
 
-public class VEHICULE implements Roulant, Transport{
+import Interface.Roulant;
+import Interface.Transport;
+
+public class VEHICULE implements Roulant, Transport {
     private String marque;
     private int annee_fabrication;
     private String modele;
